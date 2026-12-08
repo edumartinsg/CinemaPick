@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/*
+ * One token set for the whole visual identity, so a rebrand is a change in this block and
+ * not in every component. Roles are semantic (page, card, text, action) and never name a hue,
+ * because the hue behind a role can change while the role stays.
+ */
+@theme {
+  --color-night: #110816;
+  --color-plum: #211330;
+  --color-poster: #3f2656;
+  --color-soft: #2e1b42;
+  --color-line: rgb(245 241 247 / 0.16);
+  --color-cream: #f5f1f7;
+  --color-mist: #bdb4c7;
+  --color-brand: #2bc16e;
+  --color-brand-hover: #5bd68d;
+  --color-brand-deep: #0e7a43;
+  --color-accent: #b792e8;
+
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Montserrat Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --animate-ring: ring 2.4s ease-out infinite;
+  --animate-drop-in: drop-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+
+  @keyframes ring {
+    0% { box-shadow: 0 0 0 0 rgb(43 193 110 / 0.55); }
+    70% { box-shadow: 0 0 0 14px rgb(43 193 110 / 0); }
+    100% { box-shadow: 0 0 0 0 rgb(43 193 110 / 0); }
+  }
+  @keyframes drop-in {
+    0% { opacity: 0; transform: translateY(-14px) scale(0.96); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+  }
+}
+
+html,
+body {
+  background: var(--color-night);
+  color: var(--color-cream);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+/* Motion is decoration, so it is removed for anyone who asked their system for less of it. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
