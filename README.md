@@ -154,9 +154,7 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 6. Product judgement: features deliberately not built, documented as decisions.
 7. An accessible, mobile first interface built on server components, with state kept in the URL so results are shareable.
 
-## How I used AI
-
-AI is a tool on this project, not the author. The rule is simple: nothing is merged that I cannot explain line by line.
+## How I use AI
 
 | Area                          | Who writes                                                   | Why                                                                |
 | ----------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------ |
