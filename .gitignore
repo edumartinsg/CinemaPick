@@ -1,5 +1,7 @@
 node_modules
 .next
+STUDY-PLAN.md
+.gitignore
 .turbo
 dist
 *.tsbuildinfo

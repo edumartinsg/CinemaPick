@@ -8,11 +8,19 @@ Cinemapick is not a film diary or a social network. There is no feed, no likes a
 
 ## At a glance
 
-| If you have | Look at                                                                                                                          |
-| ----------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| 2 minutes   | [Why it exists](#why-it-exists) and [Features](#features)                                                                        |
-| 10 minutes  | `packages/core`, where the filter rules, comfort labels and the country rule live, with their tests                              |
-| 30 minutes  | [ARCHITECTURE.md](./ARCHITECTURE.md), where every decision states what it is, what it does here and why it beat the alternatives |
+- [Why it exists](#why-it-exists) and [Features](#features): what the product does and the idea behind it
+- `packages/core`: the filter rules, comfort labels and the country rule, with their tests
+- [ARCHITECTURE.md](./ARCHITECTURE.md): every decision, what it does here and why it beat the alternatives
+
+## Screenshots
+
+Running on sample data. Home, the Find my film wizard, Spin and the Watchlist with Lucky Drop.
+
+|                                                                                                        |                                                                                             |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
+| ![Home with the Find my film entry point, Explore the world and Lucky Drop](docs/screenshots/home.png) | ![Find my film wizard, step 1 of 5, genre picker](docs/screenshots/wizard.png)              |
+| ![Spin, country and decade reels with lock buttons](docs/screenshots/spin.png)                         | ![Watchlist with genre, country, decade and length filters](docs/screenshots/watchlist.png) |
+| ![Your picks results](docs/screenshots/yourpicks.png) s                                                |
 
 ## Why it exists
 
