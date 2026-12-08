@@ -8,11 +8,9 @@ Cinemapick is not a film diary or a social network. There is no feed, no likes a
 
 ## At a glance
 
-| If you have | Look at                                                                                                                          |
-| ----------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| 2 minutes   | [Why it exists](#why-it-exists) and [Features](#features)                                                                        |
-| 10 minutes  | `packages/core`, where the filter rules, comfort labels and the country rule live, with their tests                              |
-| 30 minutes  | [ARCHITECTURE.md](./ARCHITECTURE.md), where every decision states what it is, what it does here and why it beat the alternatives |
+- [Why it exists](#why-it-exists) and [Features](#features): what the product does and the idea behind it
+- `packages/core`: the filter rules, comfort labels and the country rule, with their tests
+- [ARCHITECTURE.md](./ARCHITECTURE.md): every decision, what it does here and why it beat the alternatives
 
 ## Why it exists
 
